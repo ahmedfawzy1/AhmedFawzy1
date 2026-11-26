@@ -83,5 +83,3 @@ and developer experience.
 | **Orlai** | E-commerce platform with real-time cart updates, secure authentication, and centralized management. |
 
 Explore more projects on my [portfolio](https://ahmedfawzy.vercel.app/).
-
----
